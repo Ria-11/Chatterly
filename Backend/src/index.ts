@@ -1,7 +1,10 @@
 import express, { Request, Response } from "express";
 import dotenv from "dotenv";
+import DBconnect from "./db"; 
 
 dotenv.config();
+
+DBconnect(); //call before definig your models!!!!
 
 const app = express();
 app.use(express.json());
